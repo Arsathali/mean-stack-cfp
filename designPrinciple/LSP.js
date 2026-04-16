@@ -1,0 +1,8 @@
+
+
+// LISKOV-SIBSTITUTION PRINCIPLE (LSP)
+
+//Bad
+
+
+

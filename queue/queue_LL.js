@@ -42,9 +42,4 @@ class Queue{
     }
 }
 
-let q = new Queue();
-q.enQueue(12);
-q.enQueue(13);
-q.enQueue(14);
-q.deQueue();
-q.print();
+export default Queue;
